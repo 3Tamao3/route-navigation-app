@@ -14,5 +14,3 @@ A full-stack mobile navigation app built with React Native (Expo) on the fronten
 - Prisma
 - JWT
 
-# Demo Video->
-https://github.com/user-attachments/assets/bf5cfd42-9054-4448-8eca-c783c6ed9ac3
